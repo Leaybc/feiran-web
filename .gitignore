@@ -1,0 +1,7 @@
+node_modules
+dist
+.vite
+.pptx-extract
+pptx-contact-sheet.jpg
+
+.waylog
