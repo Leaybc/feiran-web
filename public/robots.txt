@@ -1,0 +1,12 @@
+User-agent: *
+Allow: /
+
+# 百度爬虫
+User-agent: Baiduspider
+Allow: /
+
+# 谷歌爬虫
+User-agent: Googlebot
+Allow: /
+
+Sitemap: https://www.flyansolutions.com/sitemap.xml

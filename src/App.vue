@@ -213,7 +213,7 @@ onBeforeUnmount(() => {
   <header :class="['site-header', { 'is-scrolled': scrolled }]">
     <div class="scroll-progress" :style="{ width: `${scrollProgress}%` }" aria-hidden="true"></div>
     <a class="brand" href="#top" aria-label="返回首页" @click="closeMenu">
-      <img src="/images/feiran-logo-cropped.png" alt="" />
+      <img src="/images/feiran-logo-cropped.png" alt="合肥飞然信息科技有限公司 Logo" />
       <span>FEIRAN</span>
     </a>
 
@@ -243,8 +243,12 @@ onBeforeUnmount(() => {
 
   <main id="top">
     <section class="hero">
-      <div class="hero-media" aria-hidden="true">
-        <img src="/images/hero-suda-cherry.png" alt="" fetchpriority="high" />
+      <div class="hero-media">
+        <img
+          src="/images/hero-suda-cherry.png"
+          alt="合肥飞然文创礼品定制 · 苏州大学樱花季校园文创系列"
+          fetchpriority="high"
+        />
       </div>
       <div class="hero-content" data-reveal>
         <p class="eyebrow">以文造物 · 为域赋新</p>
